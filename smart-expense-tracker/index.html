@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>
+            <i class="fa-solid fa-wallet"></i>
+            Smart Expense Tracker
+        </h1>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+    <!-- ================= CONTAINER ================= -->
+
+    <div class="container">
+
+        <!-- SUMMARY CARDS -->
+
+        <section class="summary">
+
+            <div class="card balance">
+
+                <h3>Total Balance</h3>
+
+                <h2 id="balance">
+                    ₹0
+                </h2>
+
+            </div>
+
+            <div class="card income">
+
+                <h3>Total Income</h3>
+
+                <h2 id="income">
+                    ₹0
+                </h2>
+
+            </div>
+
+            <div class="card expense">
+
+                <h3>Total Expense</h3>
+
+                <h2 id="expense">
+                    ₹0
+                </h2>
+
+            </div>
+
+        </section>
+
+        <!-- ADD TRANSACTION -->
+
+        <section class="form-section">
+
+            <h2>Add New Transaction</h2>
+
+            <form id="transactionForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Transaction Title"
+                    required>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    required>
+
+                <select id="type">
+
+                    <option value="Income">
+                        Income
+                    </option>
+
+                    <option value="Expense">
+                        Expense
+                    </option>
+
+                </select>
+
+                <button type="submit">
+                    Add Transaction
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- SEARCH -->
+
+        <section class="search-box">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Search Transaction">
+
+        </section>
+
+        <!-- FILTER -->
+
+        <section class="filter">
+
+            <label>Filter :</label>
+
+            <select id="filter">
+
+                <option value="All">
+                    All
+                </option>
+
+                <option value="Income">
+                    Income
+                </option>
+
+                <option value="Expense">
+                    Expense
+                </option>
+
+            </select>
+
+        </section>
+
+        <!-- TRANSACTION LIST -->
+
+        <section class="history">
+
+            <h2>Transaction History</h2>
+
+            <ul id="transactionList">
+
+                <!-- JavaScript will display data here -->
+
+            </ul>
+
+        </section>
+
+        <!-- NO DATA MESSAGE -->
+
+        <p id="emptyMessage">
+
+            No Transactions Found
+
+        </p>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Smart Expense Tracker |
+            Designed by Nivetha Senthil
+
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>

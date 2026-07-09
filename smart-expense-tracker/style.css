@@ -1,0 +1,447 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    transition:0.4s;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    background:#0077ff;
+    color:#fff;
+    padding:20px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:30px;
+}
+
+#themeBtn{
+
+    border:none;
+    background:white;
+    color:#0077ff;
+
+    padding:10px 20px;
+
+    cursor:pointer;
+
+    border-radius:6px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+#themeBtn:hover{
+
+    background:#222;
+    color:white;
+
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:30px auto;
+
+}
+
+/* ===========================
+   SUMMARY CARDS
+=========================== */
+
+.summary{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    padding:25px;
+
+    border-radius:12px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+.balance{
+
+    background:#0077ff;
+
+}
+
+.income{
+
+    background:#28a745;
+
+}
+
+.expense{
+
+    background:#dc3545;
+
+}
+
+.card h2{
+
+    margin-top:15px;
+
+    font-size:32px;
+
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-section{
+
+    margin-top:40px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.form-section h2{
+
+    margin-bottom:20px;
+
+}
+
+form{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+    gap:15px;
+
+}
+
+input,
+select{
+
+    padding:12px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+button{
+
+    background:#0077ff;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#0056c9;
+
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.search-box{
+
+    margin:30px 0;
+
+}
+
+.search-box input{
+
+    width:100%;
+
+    padding:15px;
+
+}
+
+/* ===========================
+   FILTER
+=========================== */
+
+.filter{
+
+    margin-bottom:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* ===========================
+   HISTORY
+=========================== */
+
+.history{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.history h2{
+
+    margin-bottom:20px;
+
+}
+
+#transactionList{
+
+    list-style:none;
+
+}
+
+#transactionList li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border-left:6px solid green;
+
+    background:#f7f7f7;
+
+    border-radius:8px;
+
+}
+
+#transactionList li.expense{
+
+    border-left:6px solid red;
+
+}
+
+.delete-btn{
+
+    background:red;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+.delete-btn:hover{
+
+    background:darkred;
+
+}
+
+/* ===========================
+   EMPTY MESSAGE
+=========================== */
+
+#emptyMessage{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:gray;
+
+    font-size:18px;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:50px;
+
+    background:#0077ff;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+}
+
+/* ===========================
+   DARK MODE
+=========================== */
+
+.dark{
+
+    background:#121212;
+
+    color:white;
+
+}
+
+.dark header{
+
+    background:#1f1f1f;
+
+}
+
+.dark .form-section,
+.dark .history{
+
+    background:#202020;
+
+    color:white;
+
+}
+
+.dark input,
+.dark select{
+
+    background:#333;
+
+    color:white;
+
+    border:1px solid #555;
+
+}
+
+.dark #transactionList li{
+
+    background:#2b2b2b;
+
+}
+
+.dark footer{
+
+    background:#1f1f1f;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header{
+
+flex-direction:column;
+
+gap:20px;
+
+text-align:center;
+
+}
+
+.summary{
+
+grid-template-columns:1fr;
+
+}
+
+form{
+
+grid-template-columns:1fr;
+
+}
+
+.filter{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+#transactionList li{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:10px;
+
+}
+
+}
